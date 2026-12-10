@@ -1,10 +1,9 @@
-prodotti letti: 616
+prodotti letti: 613
 … 0 elaborate, 0 con AR, 0 min
-… 40 elaborate, 32 con AR, 3 min
+… 40 elaborate, 31 con AR, 3 min
 … 80 elaborate, 67 con AR, 5 min
-… 120 elaborate, 100 con AR, 7 min
-… 160 elaborate, 110 con AR, 16 min
+… 120 elaborate, 100 con AR, 8 min
+… 160 elaborate, 108 con AR, 17 min
 … 200 elaborate, 129 con AR, 22 min
-… 240 elaborate, 138 con AR, 31 min
-… 280 elaborate, 162 con AR, 35 min
-montature: 615 · con AR: 162 · senza misure: 4
+… 240 elaborate, 137 con AR, 31 min
+montature: 612 · con AR: 160 · senza misure: 4
